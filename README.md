@@ -88,7 +88,7 @@ Week 1 build log
 
 * Gas 不足
 * MetaMask 网络配置
-* 测试网 ETH 获取
+* 测试网 monad 测试币获取
 
 ---
 
